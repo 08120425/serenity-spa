@@ -1,0 +1,40 @@
+# Dependencias
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Builds
+dist/
+build/
+
+# Temporales
+temp/
+tmp/
+
+# Covertura de tests
+coverage/
+
+# Archivos de bloqueo opcionales
+package-lock.json
+yarn.lock
+
+# MongoDB local
+data/
